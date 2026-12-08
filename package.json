@@ -1,0 +1,1 @@
+{"name":"circular-futures-lab-2035","version":"1.0.0","private":true,"type":"module","scripts":{"dev":"npx --yes serve .","test":"node --check app.js && node --test tests.mjs"}}
